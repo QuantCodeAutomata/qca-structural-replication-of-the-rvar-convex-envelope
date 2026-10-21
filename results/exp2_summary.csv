@@ -1,0 +1,5 @@
+case,alpha,beta,lambda,scenario,budget_error,continuity_xi_1_alpha,continuity_hat_xi,continuity_tilde_xi,continuity_bar_xi,continuity_underline_xi
+Sc1_lam0,0.2,0.6,0.0,1,2.5473e-05,1.57e+00,,,,
+Sc1_lam_int,0.2,0.6,0.5,1,1.8501e-05,1.00e+00,1.41e-06,,,
+Sc2_lam0,0.01,0.5,0.0,2,4.7626e-05,9.17e-01,,1.08e-06,,
+Sc2_lam_int,0.01,0.5,0.5,2,2.5002e-05,4.58e-01,,,1.11e-06,1.11e-06
